@@ -3,8 +3,8 @@
 
 EAPI=8
 
-KFMIN=6.30
-QTMIN=6.11.2
+KFMIN=6.27
+QTMIN=6.11
 inherit ecm gear.kde.org
 
 DESCRIPTION="Terminal app for Plasma Mobile"
